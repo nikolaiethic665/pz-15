@@ -6,3 +6,12 @@ body { margin: 0; font-family: Arial, sans-serif; background: #f6f6f6; color: #2
 .card__title { margin: 0 0 16px; }
 .card__preview { margin: 0 0 24px; }
 .card__link { color: inherit; }
+
+.card { box-sizing: border-box; width: 420px; max-width: 100%; overflow-wrap: anywhere; }
+.card__category { text-transform: uppercase; letter-spacing: 0.12em; }
+.card__title { font-size: 1.65rem; line-height: 1.2; font-weight: 700; }
+.card__preview { font-size: 16px; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card__link { text-decoration: underline; }
+.card__link:hover { text-decoration-thickness: 2px; }
+
+.page { grid-template-columns: minmax(0, 1fr); }
